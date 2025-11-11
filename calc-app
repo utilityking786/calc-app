@@ -1,0 +1,8 @@
+vercel.json      index.html   {
+  "routes": [
+    {
+      "src": "/[^.]+$",
+      "dest": "index.html"
+    }
+  ]
+}
